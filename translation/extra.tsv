@@ -1,0 +1,282 @@
+go	前往
+ask	询问
+text	文本
+idle	空闲
+busy	忙碌
+plan	计划
+done	完成
+open	打开
+close	关闭
+read	读取
+write	写入
+manage	管理
+full	完全
+auto	自动
+yes	是
+no	否
+on	开
+off	关
+ok	正常
+bad	错误
+warn	警告
+info	提示
+error	错误
+failed	失败
+running	运行中
+stopped	已停止
+pending	待处理
+completed	已完成
+cancelled	已取消
+blocked	受阻
+ready	就绪
+active	活跃
+new	新建
+health	健康度
+coder	编码员
+tester	测试员
+reviewer	审查员
+researcher	研究员
+architect	架构师
+planner	规划员
+coordinator	协调者
+worker	工蜂
+queen	蜂后
+MAIN	主要
+SWARM	蜂群
+MIND	智能
+SAFETY	安全
+NETWORK	网络
+TOOLS	工具
+INTELLIGENCE	智能
+SAFETY & OPS	安全与运维
+NETWORK & EXTEND	网络与扩展
+Missions	任务
+Overview	概览
+Swarm	蜂群
+Hive-Mind	蜂巢思维
+Claims	认领
+Workflows	工作流
+Federation	联邦
+Plugins	插件
+Learning	学习
+Memory	记忆
+Cost	费用
+Timeline	时间线
+Approvals	审批
+Events	事件
+Room	会议室
+Terminal	终端
+Skills	技能
+Performance	性能
+Automation	自动化
+Vector Lab	向量实验室
+Self-Evolution	自进化
+Dev Tools	开发工具
+Sandbox	沙盒
+Plugin Catalog	插件目录
+Settings	设置
+Help	帮助
+Back	返回
+rGi	rGi
+dispatching…	派发中…
+running…	运行中…
+writing…	写入中…
+reading…	读取中…
+looking…	查看中…
+scanning…	扫描中…
+listing…	列出中…
+claude -p · read-only	claude -p · 只读
+function hooks	函数钩子
+groups	分组
+coordinate	协调
+observe	观察
+protect	防护
+extend	扩展
+Neural	神经
+MetaHarness	脚手架
+Memory Lab	记忆实验室
+Cost & Budget	费用与预算
+The Room	会议室
+Plugins & Mods	插件与模组
+ADRs	架构决策
+ruRE	逆向工程
+depth	深度
+standard	标准
+feature	功能
+level	级别
+scope	范围
+install	安装
+project	项目
+helpers	辅助脚本
+hierarchical	层级
+specialized	专业分工
+running	运行中
+hand off or release it if the work stopped	若工作已停，请移交或释放
+measured	实测
+topology	拓扑
+byzantine	拜占庭
+consensus	共识
+quorum	法定人数
+trust	信任
+stealable	可接手
+trajectories	轨迹
+patterns	模式
+signals	信号
+routing	路由
+local	本地
+read-only	只读
+runs at once	立即运行
+writes a file or memory	写文件或记忆
+asks first	先询问
+compute or models	计算或模型
+budget	预算
+headroom	余量
+window	时间窗
+session	会话
+kind	类型
+any	全部
+nothing	暂无
+registration	注册
+pubkey	公钥
+limit	上限
+label	标签
+empty	空
+here	此处
+motion	动效
+colors	颜色
+head	预览
+simple	简易
+advanced	高级
+default	默认
+icons	仅图标
+brief	简短
+rich	丰富
+cells	字符格
+important	重要
+protector	护卫
+ring	环形
+star	星形
+mesh	网状
+adaptive	自适应
+hybrid	混合
+dispatches	派发记录
+templates	模板
+predict	预测
+enable	启用
+reset	重置
+current	当前
+champion	冠军
+execute	执行
+propose	提议
+evaluate	评估
+verify	验证
+sandboxed	沙盒化
+process	进程
+throwaway shells	用完即弃的 shell
+parse only	仅解析
+a command asks	命令先询问
+local list	本地列表
+creates ask	创建先询问
+writes ask	写入先询问
+keys are never	密钥从不显示
+measured tool calls	实测工具调用
+simple settings	简易设置
+read-only; edits nothing	只读；不改任何东西
+Claude control	Claude 控制权
+Claude control: confirm	Claude 控制：确认方式
+Ask before each AI turn	每个 AI 轮次前询问
+Turn budget (USD)	轮次预算（美元）
+Mission spend cap (USD)	任务花费上限（美元）
+Claude model	Claude 模型
+ADR folder	ADR 文件夹
+ADR file name pattern	ADR 文件名模式
+Mission guidance	任务指导
+Advisor checkpoints	顾问检查点
+Advisor model	顾问模型
+RuvNet Brain nudge	RuvNet Brain 提示
+Mission loop interval	任务循环间隔
+Loop may commit	循环可提交
+Loop may push	循环可推送
+Loop may publish	循环可发布
+Mission gates	任务关卡
+Navigation style	导航样式
+Desktop pictures	桌面版图形
+Swarm topology	蜂群拓扑
+Memory backend	记忆后端
+claude -p --max-budget-usd: the most one turn may spend; the sandbox stays read-only	claude -p --max-budget-usd：单轮最多花费；沙盒保持只读
+claude runs read-only in plan mode and codex in a read-only sandbox: this view never widens either.	claude 在 plan 模式下只读运行，codex 在只读沙盒中运行：本页面从不放宽任何一个。
+claude -p in plan mode, a per-turn budget cap (Settings), one session per project · billed to your Claude plan	claude -p 用 plan 模式，有单轮预算上限（设置），每个项目一个会话 · 从你的 Claude 套餐计费
+claude -p in plan mode, a per-turn budget cap (Settings), one session per project	claude -p 用 plan 模式，有单轮预算上限（设置），每个项目一个会话
+claude -p and codex exec	claude -p 和 codex exec
+every level	所有级别
+0 failed	0 个失败
+1 pending	1 个待处理
+0 done	0 个完成
+no budget set	未设预算
+FAIL	失败
+simple	简易
+What’s new	新内容
+claude -p and codex exec: saved here, applied to the next turn	claude -p 和 codex exec：保存在此，下一轮生效
+saved here, applied to the next turn	保存在此，下一轮生效
+how to fix it	修复方法
+ruflo state in	ruflo 状态位于
+auto-documentation	自动生成文档
+performance optimization	性能优化
+never run here	这里从未运行
+(none)	（无）
+none	无
+PENDING	待处理
+AUDIT	审计
+PRELOAD	预加载
+DEEPDIVE	深度分析
+DOCUMENT	文档
+REFACTOR	重构
+TESTGAPS	测试缺口
+running	运行中
+implementation	实现
+list	列表
+templates	模板
+0 failed	0 个失败
+{} failed	{} 个失败
+{} runs	{} 次运行
+assign to: {}	分配给：{}
+{}: not asked yet	{}：尚未询问
+not asked yet	尚未询问
+signature not checked here	此处未验签名
+RuvNet Brain: unknown	RuvNet Brain：未知
+plugin data not readable	插件数据不可读
+(optional third-party plugin; ru…	（可选第三方插件；ru…
+need {} of {}	需 {}/{}
+by system	按系统
+stealable {}	可接手 {}
+open task	打开任务
+offered for stealing	提供接手
+hive-mind proposal	蜂巢提案
+lanes observed since the console loaded, plus no history yet	控制台加载以来观察到的泳道，暂无历史
+restart/reload may be needed	可能需重启或重载
+bad	坏
+AGENTS	智能体
+topology {}	拓扑 {}
+tasks {}	任务 {}
+health {}%	健康度 {}%
+spawn a {} agent	生成 {} 智能体
+spawn an {} agent	生成 {} 智能体
+spawn a coder agent	生成编码员智能体
+spawn a tester agent	生成测试员智能体
+spawn a reviewer agent	生成审查员智能体
+spawn a researcher agent	生成研究员智能体
+spawn an architect agent	生成架构师智能体
+spawn a planner agent	生成规划员智能体
+spawn a security-auditor agent	生成安全审计员智能体
+spawn a performance-engineer agent	生成性能工程师智能体
+{} agents on disk (every swarm)	磁盘上 {} 个智能体（所有蜂群）
+ruflo-console {} is published to github.com/AlanChuaDev/ruflo-console-zh (you have {}{}).	ruflo-console {} 已发布到 github.com/AlanChuaDev/ruflo-console-zh（你的是 {}{}）。
+when a newer ruflo-console is published to github.com/AlanChuaDev/ruflo-console-zh: ask (offer it at load), auto (install a new minor or patch version without asking; a new major version still asks), or off (never look). One small request to GitHub a day; the install is Claude Code’s own claude plugin update, and takes effect after a restart	当 github.com/AlanChuaDev/ruflo-console-zh 发布新版 ruflo-console 时：ask（加载时提示）、auto（不询问安装新次版本和补丁版本；大版本仍询问）或 off（从不检查）。每天向 GitHub 发一次小请求；安装用 Claude Code 自带的 claude plugin update，重启后生效
+RuvNet Brain: on (optional third-party plugin; ruflo works the same without it)	RuvNet Brain：开启（可选第三方插件；不装 ruflo 照常工作）
+RuvNet Brain: not installed (optional third-party plugin; ruflo works the same without it)	RuvNet Brain：未安装（可选第三方插件；不装 ruflo 照常工作）
+RuvNet Brain: installed, disabled (optional third-party plugin; ruflo works the same without it)	RuvNet Brain：已安装但停用（可选第三方插件；不装 ruflo 照常工作）
+RuvNet Brain: unknown (plugin data not readable) (optional third-party plugin; ruflo works the same without it)	RuvNet Brain：未知（插件数据不可读）（可选第三方插件；不装 ruflo 照常工作）
+Report bugs at github.com/ruvnet/ruflo/issues.	翻译问题请到 github.com/AlanChuaDev/ruflo-console-zh/issues 反馈；功能缺陷到 github.com/ruvnet/ruflo/issues。
+the full explainer: docs/ruflo-explained.md in the ruflo repository (github.com/ruvnet/ruflo) · bugs: github.com/ruvnet/ruflo/issues	完整说明：github.com/ruvnet/ruflo 的 docs/ruflo-explained.md · 翻译问题：github.com/AlanChuaDev/ruflo-console-zh/issues
+still running after {}ms	{} 毫秒后仍在运行
+$.process.run({}) aborted	$.process.run({}) 已中止

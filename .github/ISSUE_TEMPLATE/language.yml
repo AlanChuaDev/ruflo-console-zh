@@ -1,0 +1,13 @@
+name: 其他语言 / Another language
+description: 希望支持别的语言 / Ask for another language
+title: "[语言] "
+body:
+  - type: input
+    attributes:
+      label: 想要什么语言 / Which language
+      placeholder: 繁體中文, 日本語, Bahasa Melayu …
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: 补充说明 / Anything else

@@ -1,0 +1,18 @@
+name: 翻译问题 / Translation problem
+description: 哪里翻错了、没翻到或排版乱了 / Wrong, missing or broken text
+title: "[翻译] "
+body:
+  - type: textarea
+    attributes:
+      label: 问题是什么 / What is wrong
+      description: 可以直接粘贴截图（注意遮住私人信息） / Paste a screenshot; hide anything private
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: 哪一页 / Which page
+      placeholder: /ruflo swarm
+  - type: input
+    attributes:
+      label: 系统和 Claude Code 版本 / OS and Claude Code version
+      placeholder: Windows 11, Claude Code 2.1.346

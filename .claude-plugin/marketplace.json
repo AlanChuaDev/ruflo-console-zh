@@ -1,0 +1,15 @@
+{
+  "name": "ruflo-zh",
+  "description": "ruflo 控制台非官方中文版 · Unofficial Chinese edition of the ruflo console",
+  "owner": {
+    "name": "AlanChuaDev",
+    "url": "https://github.com/AlanChuaDev"
+  },
+  "plugins": [
+    {
+      "name": "ruflo-console",
+      "source": "./plugins/ruflo-console",
+      "description": "ruflo 控制台中文版（原作 ruvnet/ruflo，MIT）"
+    }
+  ]
+}
